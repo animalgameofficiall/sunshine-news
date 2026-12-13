@@ -1,0 +1,8 @@
+news.json
+news.tmp
+images/
+__pycache__/
+.venv/
+.env
+models/
+translations*/
